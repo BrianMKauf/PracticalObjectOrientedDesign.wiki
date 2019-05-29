@@ -1,3 +1,4 @@
+[Link to Chapter 2 Code](https://github.com/BrianMKauf/PracticalObjectOrientedDesign/blob/master/chapter_2.rb)
 ~~~
 class ObscuringReferences
    attr_reader :data
